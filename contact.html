@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact &amp; Volunteer | TRUWA</title>
+  <meta name="description" content="Write to TRUWA, visit Haji Haroon Bhilwani Clinic in Makhandi, Badin, or volunteer as a doctor, nurse, or educator." />
+  <link rel="canonical" href="https://ruraluplift.org/contact" />
+  <meta property="og:title" content="Contact &amp; Volunteer | TRUWA" />
+  <meta property="og:description" content="Get in touch with The Rural Uplift &amp; Welfare Association (TRUWA) in rural Badin, Sindh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ruraluplift.org/contact" />
+  <meta property="og:image" content="https://ruraluplift.org/img/photos/dispensary-team.jpg" />
+  <link rel="icon" href="img/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap">
+      <div class="nav-row">
+        <a class="brand" href="./">
+          <img class="official-logo" src="img/logo.png" width="60" height="60" alt="TRUWA official logo" />
+          <span>
+            <span class="brand-title">TRUWA</span>
+            <small class="brand-sub">The Rural Uplift &amp; Welfare Association</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./">Home</a>
+          <a href="about">About</a>
+          <a href="health">Free Dispensary</a>
+          <a href="education">Schools</a>
+          <a href="contact" aria-current="page">Contact</a>
+          <button type="button" class="theme-btn" aria-label="Switch theme">☾</button>
+          <a class="btn-primary" href="donate" style="padding:10px 20px;font-size:14.5px;">Donate</a>
+        </nav>
+        <div class="header-controls-mobile">
+          <button type="button" class="theme-btn" aria-label="Switch theme">☾</button>
+          <button type="button" class="mobile-toggle" id="burgerBtn" aria-expanded="false" aria-controls="mobileDrawer">
+            <span>Menu</span><span id="burgerIcon">☰</span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div style="display:flex;flex-direction:column;gap:12px;padding:14px 0 20px;">
+          <a href="./" style="text-decoration:none;color:var(--ink);font-weight:600;">Home</a>
+          <a href="about" style="text-decoration:none;color:var(--ink);font-weight:600;">About TRUWA</a>
+          <a href="health" style="text-decoration:none;color:var(--ink);font-weight:600;">Free Dispensary</a>
+          <a href="education" style="text-decoration:none;color:var(--ink);font-weight:600;">Village Schools</a>
+          <a href="contact" style="text-decoration:none;color:var(--madder);font-weight:700;">Contact &amp; Volunteer</a>
+          <a class="btn-primary" href="donate" style="margin-top:4px;">Support TRUWA</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="kicker">Contact · Visit · Volunteer</span>
+        <h1 class="hero-h1" style="max-width:18ch;">Write to us, visit in Badin, or volunteer your time.</h1>
+        <p class="hero-lede" style="margin-bottom:0;">
+          Whether you want to support our clinic and schools, ask about our welfare accounts, or volunteer a day a month as a doctor, nurse, or teacher, we would love to hear from you.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="wrap two-col reveal">
+        <div class="archival-frame" style="padding:24px;">
+          <h2 class="serif" style="font-size:24px;margin:0 0 6px;color:var(--ink);">Send a Message</h2>
+          <p style="font-size:14px;color:var(--ink-muted);margin:0 0 16px;">
+            Use the form below and our team will reply directly to your email or WhatsApp:
+          </p>
+          <form name="contact-inquiry" method="POST" data-truwa-form="contact-inquiry">
+            <input type="hidden" name="form_name" value="contact-inquiry" />
+            <p class="hidden-honeypot"><label>Do not fill this out: <input name="bot_field" tabindex="-1" autocomplete="off" /></label></p>
+            <input class="form-input" type="text" name="name" required placeholder="Your name" />
+            <input class="form-input" type="email" name="email" required placeholder="Your email address" />
+            <select class="form-input" name="topic">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Donation or Zakat Question">Donation or Zakat Question</option>
+              <option value="Volunteering (Doctor / Nurse / Educator)">Volunteering (Doctor / Nurse / Educator)</option>
+              <option value="Visiting the free dispensary">Visiting our free dispensary in one of the most remote villages</option>
+            </select>
+            <textarea class="form-input" name="message" required placeholder="How can we help, or what would you like to offer?"></textarea>
+            <button type="submit" class="btn-primary" style="width:100%;">Send Message →</button>
+          </form>
+          <div class="form-success" style="display:none;margin-top:12px;padding:12px;border-radius:8px;background:var(--sage-soft);color:var(--sage);font-size:13.5px;font-weight:600;">
+            ✓ Thank you! Your message has been received and we will respond shortly.
+          </div>
+          <div class="form-error" style="display:none;margin-top:12px;padding:12px;border-radius:8px;background:var(--madder-soft);color:var(--madder);font-size:13.5px;font-weight:600;">
+            Could not submit right now — please email <a href="mailto:info@ruraluplift.org">info@ruraluplift.org</a>.
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div class="step-card">
+            <div class="step-num">Direct Email</div>
+            <h3 class="serif" style="font-size:20px;margin:0 0 6px;color:var(--ink);">Write Anytime</h3>
+            <p style="margin:0;font-size:15px;"><a href="mailto:info@ruraluplift.org" style="color:var(--madder);font-weight:700;">info@ruraluplift.org</a></p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">Visit the Dispensary</div>
+            <h3 class="serif" style="font-size:20px;margin:0 0 6px;color:var(--ink);">Haji Haroon Bhilwani Clinic</h3>
+            <p style="margin:0;font-size:14.5px;color:var(--ink-muted);">Makhandi, District Badin, Sindh.<br/>Open every Tuesday and Saturday.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">Medical &amp; Teaching Volunteers</div>
+            <h3 class="serif" style="font-size:20px;margin:0 0 6px;color:var(--ink);">Give a Day a Month</h3>
+            <p style="margin:0;font-size:14.5px;color:var(--ink-muted);">Doctors, nurses, and teachers who can contribute even one clinic or school day a month make a lasting impact in rural Badin.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">Community Updates</div>
+            <h3 class="serif" style="font-size:20px;margin:0 0 6px;color:var(--ink);">Follow TRUWA</h3>
+            <p style="margin:0;font-size:14.5px;"><a href="https://www.facebook.com/truwapakistan" rel="me" target="_blank" style="color:var(--madder);font-weight:700;">TRUWA on Facebook →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="wrap two-col center">
+        <div>
+          <h2 class="serif" style="font-size:clamp(26px,3.2vw,36px);margin:0 0 8px;color:#fff;">Ready to support free care and village schools?</h2>
+          <p style="margin:0;color:#D5DCF0;">Every gift goes straight toward patient medicines and tuition-free primary classrooms in rural Badin.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a class="btn-primary" href="donate">Donate Now →</a>
+          <a class="btn-primary btn-wa" href="https://wa.me/?text=TRUWA%20provides%20free%20healthcare%20(~8%2C000%2B%20patients/year)%20and%20free%20village%20schools%20in%20rural%20Badin%2C%20Sindh%20since%201998.%20See%20their%20work%3A%20https%3A//ruraluplift.org" target="_blank" rel="noopener">Share on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <img class="official-logo footer-logo" src="img/logo.png" width="68" height="68" alt="TRUWA official logo" style="width:68px;height:68px;" />
+          <div>
+            <div class="serif" style="font-size:22px;font-weight:700;color:#fff;margin-bottom:6px;">TRUWA</div>
+            <p style="font-size:13.5px;margin:0;line-height:1.55;opacity:0.9;">The Rural Uplift &amp; Welfare Association. Serving Sindh’s remote rural areas since 1998.</p>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#F2B84B;margin-bottom:8px;">Visit in Sindh</div>
+          <p style="font-size:13.5px;margin:0;line-height:1.6;">Haji Haroon Bhilwani Clinic, Makhandi, Badin, Sindh.<br/>Open Tuesday &amp; Saturday.</p>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#F2B84B;margin-bottom:8px;">Explore</div>
+          <p style="font-size:13.5px;margin:0;line-height:1.85;"><a href="./">Home</a><br/><a href="about">About &amp; History</a><br/><a href="health">Free Dispensary</a><br/><a href="education">Village Schools</a></p>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#F2B84B;margin-bottom:8px;">Contact</div>
+          <p style="font-size:13.5px;margin:0;line-height:1.85;"><a href="mailto:info@ruraluplift.org">info@ruraluplift.org</a><br/><a href="https://www.facebook.com/truwapakistan" rel="me" target="_blank">Facebook: TRUWA</a></p>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:18px;font-size:12.5px;opacity:0.82;">
+        <span>Registered in 1998 under the Voluntary Social Welfare Agencies Ordinance 1961 · No. DSW (HYD) V-A-640 of 1998.</span>
+        <span>© <span id="yr">2026</span> TRUWA</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock"><a class="btn-primary" href="donate">Donate</a></div>
+  <script src="js/site.js"></script>
+</body>
+</html>
