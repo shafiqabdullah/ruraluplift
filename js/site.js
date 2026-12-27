@@ -244,94 +244,16 @@
     el.addEventListener('click', () => selectVillage(el.dataset.school));
   });
 
-  // 7. Interactive Donation Currency, Frequency & Zakat Calculator
-  const RATES = {
-    PKR: { sym: 'PKR ', rate: 1 },
-    USD: { sym: '~$', rate: 1 / 278 },
-    GBP: { sym: '~£', rate: 1 / 352 }
-  };
-  let state = {
-    curr: 'PKR',
-    freq: 'monthly',
-    fund: 'Sadaqah / General',
-    pkr: 15000,
-    impact: 'Supports an entire clinic day of free consultations and three-day medicine courses for 80–100 rural patients in Makhandi.'
-  };
-
-  const fmtMoney = (pkr) => {
-    const r = RATES[state.curr];
-    return r.sym + Math.round(pkr * r.rate).toLocaleString('en-US');
-  };
-
-  const syncDonationUI = () => {
-    document.querySelectorAll('[data-tier-amt]').forEach(el => {
-      el.textContent = fmtMoney(+el.dataset.tierAmt);
-    });
-    const freqWord = state.freq === 'monthly' ? 'MONTHLY' : 'ONE-TIME';
-    const amtStr = fmtMoney(state.pkr);
-
-    const rh = document.getElementById('receiptHeader');
-    const ri = document.getElementById('receiptImpact');
-    if (rh) rh.textContent = `YOUR ${freqWord} ${state.fund.toUpperCase()} GIFT · ${amtStr}`;
-    if (ri) ri.textContent = state.impact;
-
-    const summaryStr = `${state.freq === 'monthly' ? 'Monthly' : 'One-Time'} · ${amtStr} · ${state.fund}`;
-    const ps = document.getElementById('pledgeSummaryInput');
-    if (ps) ps.value = summaryStr;
-
-    const emailLink = document.getElementById('directEmailLink');
-    if (emailLink) {
-      const subj = encodeURIComponent(`Donation Pledge to TRUWA (${summaryStr})`);
-      const body = encodeURIComponent(`Assalam-o-Alaikum TRUWA team,\n\nI would like to contribute ${amtStr} (${state.freq === 'monthly' ? 'Monthly' : 'One-Time'} · ${state.fund}).\n\nPlease reply with donation coordination details.\n\nThank you.`);
-      emailLink.href = `mailto:info@ruraluplift.org?subject=${subj}&body=${body}`;
-    }
-  };
-
-  document.querySelectorAll('.curr-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      state.curr = btn.dataset.curr;
-      document.querySelectorAll('.curr-btn').forEach(b => b.classList.toggle('active', b.dataset.curr === state.curr));
-      syncDonationUI();
-    });
-  });
-
-  document.querySelectorAll('.tier-card').forEach(card => {
-    card.addEventListener('click', () => {
-      document.querySelectorAll('.tier-card').forEach(c => c.classList.remove('selected'));
-      card.classList.add('selected');
-      state.pkr = +card.dataset.pkr;
-      state.impact = card.dataset.impact;
-      syncDonationUI();
-    });
-  });
-
-  document.querySelectorAll('.freq-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      state.freq = btn.dataset.freq;
-      document.querySelectorAll('.freq-btn').forEach(b => b.classList.toggle('active', b === btn));
-      syncDonationUI();
-    });
-  });
-
-  document.querySelectorAll('.fund-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      state.fund = btn.dataset.fund;
-      document.querySelectorAll('.fund-btn').forEach(b => b.classList.toggle('active', b === btn));
-      syncDonationUI();
-    });
-  });
-
+  // 7. Support & Inquiry Channel Tabs
   document.querySelectorAll('.channel-tab').forEach(tab => {
     tab.addEventListener('click', () => {
       document.querySelectorAll('.channel-tab').forEach(t => t.classList.toggle('active', t === tab));
-      ['pledge', 'email'].forEach(id => {
+      ['inquiry', 'email'].forEach(id => {
         const pane = document.getElementById('pane-' + id);
         if (pane) pane.style.display = (id === tab.dataset.tab) ? 'block' : 'none';
       });
     });
   });
-
-  syncDonationUI();
 
   // 8. Google Apps Script Form Submission (saves to Google Sheet + sends email alert)
   const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxfvjx-_i59zpfGAJ7UAnsOmJ9ngUbzAMdBWHnRfWOjHyw17DZ2OlStaMrmbLyN7jQb/exec';
@@ -366,7 +288,6 @@
 
         if (res.ok && data && data.ok) {
           form.reset();
-          syncDonationUI();
           if (okBox) okBox.style.display = 'block';
         } else {
           if (errBox) errBox.style.display = 'block';
