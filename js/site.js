@@ -334,7 +334,7 @@
   syncDonationUI();
 
   // 8. Google Apps Script Form Submission (saves to Google Sheet + sends email alert)
-  const FORMS_ENDPOINT = 'https://script.google.com/macros/s/PENDING_DEPLOYMENT/exec';
+  const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxfvjx-_i59zpfGAJ7UAnsOmJ9ngUbzAMdBWHnRfWOjHyw17DZ2OlStaMrmbLyN7jQb/exec';
 
   document.querySelectorAll('form[data-truwa-form]').forEach(form => {
     form.addEventListener('submit', async (e) => {
