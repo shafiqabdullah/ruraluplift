@@ -704,6 +704,11 @@ a { color: inherit; }
   margin-bottom: 6px;
 }
 
+/* In Memoriam Tribute Section */
+@media (max-width: 780px) {
+  #founding-pillar > .wrap { grid-template-columns: 1fr !important; }
+}
+
 /* Continuous Connected Timeline */
 .connected-tl {
   position: relative;
